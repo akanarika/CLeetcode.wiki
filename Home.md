@@ -3,7 +3,13 @@
 ## C++
 
 ### string
-1. substr 
+1. convert char to string
+
+`string(1, c);`
+
+`string s; s.push_back(c);`
+
+2. substr 
 
 `string substr (size_t pos = 0, size_t len = npos) const;`
 
