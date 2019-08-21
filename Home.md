@@ -2,6 +2,11 @@
 
 ## C++
 
+### string
+1. substr 
+
+`string substr (size_t pos = 0, size_t len = npos) const;`
+
 ### vector
 1. insert
 ```
@@ -39,4 +44,3 @@ int main ()
 
 
 ## Graph
-
