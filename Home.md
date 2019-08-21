@@ -50,3 +50,5 @@ int main ()
 
 
 ## Graph
+1. Dijkstra
+2. Bellman-ford
