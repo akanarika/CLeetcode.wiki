@@ -48,6 +48,9 @@ int main ()
 }
 ```
 
+### heap
+1. make_heap
+
 ### pair
 1. init
 ```
