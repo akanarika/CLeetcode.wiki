@@ -79,5 +79,10 @@ int main () {
 ### bitset
 
 ## Graph
-1. Dijkstra
-2. Bellman-ford
+1. BST
+2. Dijkstra
+- non-negative weight edges
+- O(VlogV + E) (simple graph: E = O(V^2))
+3. Bellman-ford
+- +/- weight edges
+- O(VE)
