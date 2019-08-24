@@ -51,6 +51,9 @@ int main ()
 ### heap
 1. make_heap
 
+### priority_queue
+1. std::priority_queue
+
 ### pair
 1. init
 ```
